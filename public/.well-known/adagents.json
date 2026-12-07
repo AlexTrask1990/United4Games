@@ -1,4 +1,5 @@
 {
-  "$schema": "https://adcontextprotocol.org/schemas/3.2.1/adagents.json",
-  "authoritative_location": "https://united4digital.com/adagents/united4digital.com.json"
+"$schema": "https://adcontextprotocol.org/schemas/3.2.1/adagents.json",
+"authoritative_location": "https://united4digital.com/adagents/united4digital.com.json"
+"authoritative_location": "https://publink.io/adagents/wonderlo.games.json"
 }
